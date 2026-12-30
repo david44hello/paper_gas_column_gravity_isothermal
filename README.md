@@ -1,20 +1,23 @@
-# A Column of Hard-Sphere Boltzmann Gas Under Gravity Reaches the Ground's Temperature at Every Height, However Far From Equilibrium It Starts
+# A Column of Hard-Sphere Boltzmann Gas Under Gravity Becomes Isothermal, Even When Isolated, However Far From Equilibrium It Starts
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v1` (2026-12-30)  
+**Version:** `v2` (2026-12-30)  
 **Permanent record:** https://mathpreprints.org/HTTGF.RPXCD  
-**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25797132  
+**Preprint (Zenodo, v2):** https://doi.org/10.5281/zenodo.25798126  
 **All versions (Zenodo):** https://doi.org/10.5281/zenodo.25797131
 
 ## Abstract
 
-Maxwell and Boltzmann concluded that a column of gas in equilibrium under gravity has the same temperature at all heights, and Loschmidt disputed it in 1876. We prove for the Boltzmann equation that a column of gas really reaches this state, however far from it the gas starts. The gas consists of hard spheres above a horizontal wall under constant gravity, and its state depends only on the height. It forgets its initial state except for its mass. In the end the temperature is the one of the wall at all heights, uniformly on bounded intervals of heights, and the density decreases exponentially with the height. We only suppose that the initial state is bounded, that for large energies E of a particle it decays faster than E⁻³ by a small power, and that its entropy relative to the equilibrium is finite. The wall has a fixed temperature, and it reflects at least a small part of the particles diffusely and the other ones like a mirror. (An isolated column, above a perfect mirror, is not covered.) We also show that the column may need a long time. If some particles are reflected as by a mirror and the initial state is at least a multiple of exp(−E/θ₀) with a temperature θ₀ that is higher than the one of the wall, the distance to the equilibrium in L¹ is at least exp(−C t^{2/3}) for large times t, so that it decreases more slowly than every exponential. The reason is that fast particles fly high and meet the gas near the ground only rarely. For two families of heavier tails we find how fast the column relaxes, for disturbances of any size. If the tail is a power of the energy and if we measure the disturbance with enough weight for high energies, it decreases exactly like a power of t, which depends only on the tail and on the weight. If the tail is exp(−c E^{λ/2}) with 0 < λ < 2, the disturbance is at most of the order exp(−c′ t^{λ/(1+λ)}), and this exponent is the right one if some particles are reflected as by a mirror.
+Is the air in a high column colder at the top than at the bottom, if we wait long enough? Maxwell and Boltzmann concluded that a column of gas in equilibrium under gravity has the same temperature at all heights, and Loschmidt disputed it in 1876. We prove for the Boltzmann equation that a column of gas really reaches this state, however far from it the gas starts. The gas consists of hard spheres under constant gravity, and its state depends only on the height. In the old dispute the column is isolated. We let it stand above a perfect mirror. Then for every initial state with finite mass, energy and entropy there is a solution that becomes isothermal, and its final temperature is the one that belongs to its energy. This solution conserves the mass, the horizontal momentum and the energy, and it converges to the isothermal state with the same three quantities, in L¹ with the energy as a weight. The main difficulty is to exclude that a vanishing part of the gas carries energy to larger and larger velocities. If the column stands on a wall with a fixed temperature that reflects at least a small part of the particles diffusely and the other ones like a mirror, then the gas forgets its initial state except for its mass. In the end the temperature is the one of the wall at all heights, uniformly on bounded intervals of heights. Here we only suppose that the initial state is bounded, that for large energies E of a particle it decays faster than E⁻³ by a small power, and that its entropy relative to the equilibrium is finite. The column may need a long time, because fast particles fly high and meet the gas near the ground only rarely. If some particles are reflected as by a mirror and the initial state is at least a multiple of exp(−E/θ₀) with a temperature θ₀ that is higher than the one of the wall, the distance to the equilibrium in L¹ is at least exp(−C t^{2/3}) for large times t. If the initial state lies between two multiples of (1 + E)^{-p/2} with p > 7, we find the exact order of this distance, and for each wall there is exactly one critical mass at which it changes. For a lighter column it is t^{-(p-5)}. For a heavier one it is the larger order t^{-(p-q_*)}, where 5 < q_* < 6 and q_* depends only on the wall and on the mass. In a heavy column a fast particle that hits a slow one shares its energy with it, and the number of the fast particles, counted with the time that they are in the air, grows in spite of the loss of energy at the wall, as for neutrons in a reactor. Then the normalized disturbance converges to a stationary cascade that depends only on the mass and the wall. Numerically the critical mass above a completely diffuse wall is about 1.085 molecules above a piece of the ground that is as large as the cross-section of a collision.
 
 ## Contents
 
-- `paper/gas_column_gravity_isothermal_v1.pdf`: the paper (v1, 27 pages).
-- `paper/gas_column_gravity_isothermal_v1.tex`: its LaTeX source.
+- `paper/gas_column_gravity_isothermal_v2.pdf`: the paper (v2, 93 pages).
+- `paper/gas_column_gravity_isothermal_v2.tex`: its LaTeX source.
+- `lean/`: placeholder folder (will hold the Lean proof of this paper when available).
 - `SHA256SUMS`: checksums of the files.
+
+Earlier versions remain available at their tags.
 
 ## License
 
@@ -25,7 +28,7 @@ Maxwell and Boltzmann concluded that a column of gas in equilibrium under gravit
 
 Independent RFC 3161 and OpenTimestamps (Bitcoin blockchain) cryptographic timestamp proofs for each public release:
 
-- **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-30 15:25:07 UTC` (verified) | Bitcoin (OpenTimestamps): Pending Bitcoin confirmation (submitted `2026-12-30 15:25 UTC`)
+- **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](https://github.com/david44hello/paper_gas_column_gravity_isothermal/blob/main/timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](https://github.com/david44hello/paper_gas_column_gravity_isothermal/blob/main/timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-30 15:25:07 UTC` (verified) | Bitcoin (OpenTimestamps): Pending Bitcoin confirmation (submitted `2026-12-30 15:25 UTC`)
 
 Each proof certifies its own signed `timestamps/<version>/SHA256SUMS.txt` manifest (distinct from any repository root `SHA256SUMS` file), listing the exact files covered by that release timestamp.
 
